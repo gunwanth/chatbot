@@ -6,6 +6,8 @@ import pandas as pd
 import uuid
 from datetime import datetime
 
+import utils.transport
+import utils.session
 load_dotenv()
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
 
